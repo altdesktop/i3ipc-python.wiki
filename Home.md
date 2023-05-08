@@ -1,1 +1,1 @@
-Welcome to the i3ipc-python wiki!
+Welcome to the i3ipc-python wiki! -Ben
